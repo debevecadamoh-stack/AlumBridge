@@ -1,0 +1,6 @@
+# Never commit real school data
+*.csv
+!sample-*.csv
+!zip-home-values.csv
+.DS_Store
+.env
